@@ -12,15 +12,15 @@ import suhaIg6 from "@/assets/suha-ig-6.jpg";
 import { Star } from "lucide-react";
 
 const services = [
-  { title: "Weddings", description: "From intimate ceremonies to grand celebrations, we create your perfect day.", image: suhaHero2 },
-  { title: "Corporate Events", description: "Impactful corporate gatherings that leave lasting impressions.", image: suhaHero3 },
-  { title: "Private Celebrations", description: "Birthdays, anniversaries, and milestones crafted with love.", image: suhaHero4 },
+  { title: "Bruiloften", description: "Van intieme ceremonies tot grootse feesten, wij creëren jouw perfecte dag.", image: suhaHero2 },
+  { title: "Zakelijke Evenementen", description: "Indrukwekkende zakelijke bijeenkomsten die een blijvende indruk achterlaten.", image: suhaHero3 },
+  { title: "Privé Feesten", description: "Verjaardagen, jubilea en mijlpalen met liefde vormgegeven.", image: suhaHero4 },
 ];
 
 const testimonials = [
-  { name: "Sophie & Mark", text: "Élara made our wedding absolutely magical. Every detail was perfect, beyond what we could have imagined.", event: "Wedding" },
-  { name: "Laura van Dijk", text: "The attention to detail was extraordinary. Our corporate gala was the talk of the industry for months.", event: "Corporate Gala" },
-  { name: "Anna de Vries", text: "They turned my vision into reality with such elegance and grace. Truly a dream team.", event: "Birthday Celebration" },
+  { name: "Sophie & Mark", text: "Suha Events heeft onze bruiloft absoluut magisch gemaakt. Elk detail was perfect, ver boven onze verwachtingen.", event: "Bruiloft" },
+  { name: "Laura van Dijk", text: "De aandacht voor detail was buitengewoon. Ons bedrijfsfeest was maandenlang het gesprek van de dag.", event: "Bedrijfsgala" },
+  { name: "Anna de Vries", text: "Ze hebben mijn visie werkelijkheid gemaakt met zoveel elegantie en gratie. Echt een droomteam.", event: "Verjaardagsfeest" },
 ];
 
 const portfolioImages = [suhaIg1, suhaIg4, suhaIg5, suhaIg6];
@@ -31,21 +31,21 @@ const Index = () => {
       {/* Hero */}
       <section id="hero" className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
-          <img src={heroImage} alt="Luxury event table setting" className="w-full h-full object-cover" />
+          <img src={heroImage} alt="Luxe evenement decoratie" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-foreground/40" />
         </div>
         <div className="relative z-10 text-center px-6 max-w-4xl">
           <h1 className="heading-xl text-primary-foreground mb-6">
-            Creating Moments <br className="hidden md:block" />That Last Forever
+            Momenten Creëren <br className="hidden md:block" />Die Voor Altijd Blijven
           </h1>
           <p className="body-lg text-primary-foreground/90 mb-10 max-w-2xl mx-auto">
-            Bespoke event planning with elegance, warmth, and an eye for every beautiful detail.
+            Op maat gemaakte evenementstyling met elegantie, warmte en oog voor elk prachtig detail.
           </p>
           <Link
             to="/contact"
             className="inline-block bg-background text-foreground font-body text-sm tracking-wider uppercase px-10 py-4 hover:bg-accent transition-colors duration-300"
           >
-            Plan Your Event
+            Plan Jouw Evenement
           </Link>
         </div>
       </section>
@@ -56,21 +56,21 @@ const Index = () => {
           <ScrollFadeIn>
             <img
               src={founderImage}
-              alt="Event planner at work"
+              alt="Suheyla van Suha Events"
               className="w-full h-[500px] object-cover"
             />
           </ScrollFadeIn>
           <ScrollFadeIn delay={200}>
-            <p className="font-body text-sm tracking-wider uppercase text-muted-foreground mb-4">About Us</p>
-            <h2 className="heading-lg text-foreground mb-6">Where Elegance Meets Emotion</h2>
+            <p className="font-body text-sm tracking-wider uppercase text-muted-foreground mb-4">Over Ons</p>
+            <h2 className="heading-lg text-foreground mb-6">Waar Elegantie Emotie Ontmoet</h2>
             <p className="body-lg text-muted-foreground mb-8">
-              At Élara Events, we believe every occasion deserves to be extraordinary. With a passion for design and a dedication to perfection, we transform your vision into an unforgettable experience.
+              Bij Suha Events geloven we dat elke gelegenheid het verdient om bijzonder te zijn. Met een passie voor design en toewijding aan perfectie, transformeren wij jouw visie in een onvergetelijke ervaring.
             </p>
             <Link
               to="/about"
               className="inline-block font-body text-sm tracking-wider uppercase text-primary border-b border-primary pb-1 hover:opacity-70 transition-opacity duration-300"
             >
-              Learn More
+              Lees Meer
             </Link>
           </ScrollFadeIn>
         </div>
@@ -81,8 +81,8 @@ const Index = () => {
         <div className="max-w-7xl mx-auto">
           <ScrollFadeIn>
             <div className="text-center mb-16">
-              <p className="font-body text-sm tracking-wider uppercase text-muted-foreground mb-4">What We Do</p>
-              <h2 className="heading-lg text-foreground">Our Services</h2>
+              <p className="font-body text-sm tracking-wider uppercase text-muted-foreground mb-4">Wat Wij Doen</p>
+              <h2 className="heading-lg text-foreground">Onze Diensten</h2>
             </div>
           </ScrollFadeIn>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -108,7 +108,7 @@ const Index = () => {
                 to="/services"
                 className="inline-block font-body text-sm tracking-wider uppercase text-primary border-b border-primary pb-1 hover:opacity-70 transition-opacity duration-300"
               >
-                View All Services
+                Bekijk Alle Diensten
               </Link>
             </div>
           </ScrollFadeIn>
@@ -120,8 +120,8 @@ const Index = () => {
         <div className="max-w-7xl mx-auto">
           <ScrollFadeIn>
             <div className="text-center mb-16">
-              <p className="font-body text-sm tracking-wider uppercase text-muted-foreground mb-4">Our Work</p>
-              <h2 className="heading-lg text-foreground">Portfolio</h2>
+              <p className="font-body text-sm tracking-wider uppercase text-muted-foreground mb-4">Ons Werk</p>
+              <h2 className="heading-lg text-foreground">Gallerij</h2>
             </div>
           </ScrollFadeIn>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -130,7 +130,7 @@ const Index = () => {
                 <div className="overflow-hidden group">
                   <img
                     src={img}
-                    alt={`Portfolio image ${i + 1}`}
+                    alt={`Portfolio afbeelding ${i + 1}`}
                     className="w-full h-64 md:h-80 object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
@@ -143,7 +143,7 @@ const Index = () => {
                 to="/portfolio"
                 className="inline-block font-body text-sm tracking-wider uppercase text-primary border-b border-primary pb-1 hover:opacity-70 transition-opacity duration-300"
               >
-                See Full Portfolio
+                Bekijk Volledige Gallerij
               </Link>
             </div>
           </ScrollFadeIn>
@@ -155,8 +155,8 @@ const Index = () => {
         <div className="max-w-5xl mx-auto">
           <ScrollFadeIn>
             <div className="text-center mb-16">
-              <p className="font-body text-sm tracking-wider uppercase text-muted-foreground mb-4">Kind Words</p>
-              <h2 className="heading-lg text-foreground">What Our Clients Say</h2>
+              <p className="font-body text-sm tracking-wider uppercase text-muted-foreground mb-4">Lieve Woorden</p>
+              <h2 className="heading-lg text-foreground">Wat Onze Klanten Zeggen</h2>
             </div>
           </ScrollFadeIn>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -182,15 +182,15 @@ const Index = () => {
       <section id="contact" className="section-padding text-center scroll-mt-20">
         <ScrollFadeIn>
           <div className="max-w-2xl mx-auto">
-            <h2 className="heading-lg text-foreground mb-6">Ready to Create Something Beautiful?</h2>
+            <h2 className="heading-lg text-foreground mb-6">Klaar Om Iets Moois Te Creëren?</h2>
             <p className="body-lg text-muted-foreground mb-10">
-              Let's bring your vision to life. Every detail, every moment — perfectly planned.
+              Laten we jouw visie tot leven brengen. Elk detail, elk moment — perfect gepland.
             </p>
             <Link
               to="/contact"
               className="inline-block bg-primary text-primary-foreground font-body text-sm tracking-wider uppercase px-10 py-4 hover:opacity-90 transition-opacity duration-300"
             >
-              Get in Touch
+              Neem Contact Op
             </Link>
           </div>
         </ScrollFadeIn>

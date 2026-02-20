@@ -4,17 +4,17 @@ import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { to: "/", label: "Home" },
-  { to: "/about", label: "About" },
-  { to: "/services", label: "Services" },
-  { to: "/portfolio", label: "Portfolio" },
+  { to: "/about", label: "Over Ons" },
+  { to: "/services", label: "Diensten" },
+  { to: "/portfolio", label: "Gallerij" },
   { to: "/contact", label: "Contact" },
 ];
 
 const homeSections = [
-  { id: "about", label: "About" },
-  { id: "services", label: "Services" },
-  { id: "portfolio", label: "Portfolio" },
-  { id: "testimonials", label: "Testimonials" },
+  { id: "about", label: "Over Ons" },
+  { id: "services", label: "Diensten" },
+  { id: "portfolio", label: "Gallerij" },
+  { id: "testimonials", label: "Recensies" },
 ];
 
 const Navbar = () => {
@@ -42,7 +42,7 @@ const Navbar = () => {
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-sm border-b border-border/50">
       <nav className="flex items-center justify-between px-6 md:px-12 lg:px-24 py-4">
         <Link to="/" className="font-heading text-2xl tracking-widest text-foreground uppercase">
-          Élara Events
+          Suha Events
         </Link>
 
         {/* Desktop */}
@@ -96,7 +96,7 @@ const Navbar = () => {
         <button
           className="md:hidden text-foreground"
           onClick={() => setMobileOpen(!mobileOpen)}
-          aria-label="Toggle menu"
+          aria-label="Menu openen"
         >
           {mobileOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
