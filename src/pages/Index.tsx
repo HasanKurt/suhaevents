@@ -29,7 +29,7 @@ const Index = () => {
   return (
     <main>
       {/* Hero */}
-      <section className="relative h-screen flex items-center justify-center overflow-hidden">
+      <section id="hero" className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img src={heroImage} alt="Luxury event table setting" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-foreground/40" />
@@ -51,7 +51,7 @@ const Index = () => {
       </section>
 
       {/* About Preview */}
-      <section className="section-padding">
+      <section id="about" className="section-padding scroll-mt-20">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
           <ScrollFadeIn>
             <img
@@ -77,7 +77,7 @@ const Index = () => {
       </section>
 
       {/* Services */}
-      <section className="section-padding bg-secondary">
+      <section id="services" className="section-padding bg-secondary scroll-mt-20">
         <div className="max-w-7xl mx-auto">
           <ScrollFadeIn>
             <div className="text-center mb-16">
@@ -116,7 +116,7 @@ const Index = () => {
       </section>
 
       {/* Portfolio Preview */}
-      <section className="section-padding">
+      <section id="portfolio" className="section-padding scroll-mt-20">
         <div className="max-w-7xl mx-auto">
           <ScrollFadeIn>
             <div className="text-center mb-16">
@@ -151,7 +151,7 @@ const Index = () => {
       </section>
 
       {/* Testimonials */}
-      <section className="section-padding bg-secondary">
+      <section id="testimonials" className="section-padding bg-secondary scroll-mt-20">
         <div className="max-w-5xl mx-auto">
           <ScrollFadeIn>
             <div className="text-center mb-16">
@@ -179,7 +179,7 @@ const Index = () => {
       </section>
 
       {/* Final CTA */}
-      <section className="section-padding text-center">
+      <section id="contact" className="section-padding text-center scroll-mt-20">
         <ScrollFadeIn>
           <div className="max-w-2xl mx-auto">
             <h2 className="heading-lg text-foreground mb-6">Ready to Create Something Beautiful?</h2>
