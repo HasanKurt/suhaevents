@@ -23,6 +23,7 @@ const Footer = () => {
                 { to: "/services", label: "Diensten" },
                 { to: "/portfolio", label: "Gallerij" },
                 { to: "/contact", label: "Contact" },
+                { to: "/voorwaarden", label: "Algemene Voorwaarden" },
               ].map((link) => (
                 <li key={link.to}>
                   <Link
