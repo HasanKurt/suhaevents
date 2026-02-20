@@ -21,42 +21,42 @@ import suhaIg11 from "@/assets/suha-ig-11.jpg";
 import suhaIg12 from "@/assets/suha-ig-12.jpg";
 
 const allImages = [
-  { src: suhaHero1, category: "Celebrations", alt: "Balloon decoration setup", title: "Blush & Gold Balloon Arch", description: "We transformed a plain venue entrance with a stunning blush pink and gold balloon arch, adding hanging pendant lights and a custom cake backdrop that created a warm, inviting focal point." },
-  { src: suhaIg1, category: "Birthdays", alt: "Birthday decoration", title: "Dreamy Birthday Setup", description: "We elevated a simple birthday party with an elegant balloon garland in soft pastels, a custom dessert table arrangement, and coordinated décor elements that made the celebration picture-perfect." },
-  { src: suhaHero2, category: "Celebrations", alt: "Event decoration", title: "Elegant Event Styling", description: "We designed a cohesive décor concept using cascading balloon arrangements, fresh florals, and warm metallic accents that turned a standard space into a stunning celebration venue." },
-  { src: suhaIg2, category: "Weddings", alt: "Wedding decoration", title: "Romantic Wedding Décor", description: "We created an enchanting wedding atmosphere with organic balloon installations, draped fabrics, and a romantic color palette that perfectly complemented the couple's love story." },
-  { src: suhaIg4, category: "Celebrations", alt: "Celebration setup", title: "Golden Anniversary Celebration", description: "We curated a sophisticated anniversary setup with gold accents, lush greenery, and an eye-catching balloon display that honored years of love with timeless elegance." },
-  { src: suhaHero3, category: "Birthdays", alt: "Birthday setup", title: "Whimsical Birthday Wonderland", description: "We brought a birthday vision to life with a show-stopping balloon cascade, coordinated tableware, and playful details that delighted guests of all ages." },
-  { src: suhaIg5, category: "Celebrations", alt: "Event styling", title: "Chic Garden Party", description: "We transformed an outdoor area into a chic garden party with floating balloon clusters, rustic-meets-glam table settings, and ambient lighting for an unforgettable evening." },
-  { src: suhaIg6, category: "Weddings", alt: "Wedding setup", title: "Luxe Wedding Reception", description: "We designed a breathtaking reception space with towering balloon columns, custom centerpieces, and a harmonious color scheme that created an atmosphere of pure romance." },
-  { src: suhaHero4, category: "Birthdays", alt: "Party decoration", title: "Milestone Birthday Bash", description: "We orchestrated a milestone birthday with dramatic balloon installations, a personalized photo backdrop, and coordinated styling that made the guest of honor feel truly special." },
-  { src: suhaIg7, category: "Celebrations", alt: "Celebration décor", title: "Baby Shower Bliss", description: "We created a dreamy baby shower setting with delicate balloon arches in soft hues, a charming dessert display, and thoughtful details that celebrated new beginnings beautifully." },
-  { src: suhaIg8, category: "Celebrations", alt: "Event decoration", title: "Pastel Dream Event", description: "We designed an ethereal event space with a flowing pastel balloon garland, coordinated floral arrangements, and subtle gold touches that created a warm, magical ambiance." },
-  { src: suhaIg9, category: "Birthdays", alt: "Birthday celebration", title: "Glamorous Sweet Sixteen", description: "We elevated a sweet sixteen celebration with a dramatic balloon backdrop, custom lighting design, and glamorous accents that made the birthday girl's dreams come true." },
-  { src: suhaHero5, category: "Weddings", alt: "Wedding ceremony", title: "Enchanted Ceremony Arch", description: "We crafted a breathtaking ceremony backdrop with an organic balloon arch intertwined with fresh blooms, creating a magical setting for exchanging vows." },
-  { src: suhaIg10, category: "Celebrations", alt: "Event setup", title: "Tropical Celebration", description: "We brought tropical vibes to life with vibrant balloon arrangements, lush greenery, and exotic accents that transported guests to a paradise celebration." },
-  { src: suhaIg11, category: "Birthdays", alt: "Party setup", title: "Elegant First Birthday", description: "We designed a heartwarming first birthday with a custom balloon display, coordinated color palette, and adorable details that made baby's big day truly memorable." },
-  { src: suhaIg12, category: "Celebrations", alt: "Celebration styling", title: "Engagement Party Perfection", description: "We set the stage for love with a romantic balloon installation, scattered rose petals, and warm candlelight that created the perfect backdrop for a memorable engagement celebration." },
-  { src: suhaIg3, category: "Weddings", alt: "Wedding styling", title: "Classic Wedding Elegance", description: "We enhanced a classic wedding venue with refined balloon décor, elegant drapery, and a timeless color scheme that added sophistication without overwhelming the natural beauty of the space." },
+  { src: suhaHero1, category: "Feesten", alt: "Ballondecoratie setup", title: "Blush & Goud Ballonboog", description: "We transformeerden een kale locatie-ingang met een prachtige roze en gouden ballonboog, hanglampen en een op maat gemaakt taartdecor als warm welkom." },
+  { src: suhaIg1, category: "Verjaardagen", alt: "Verjaardagsdecoratie", title: "Dromerige Verjaardagsopstelling", description: "We tilden een eenvoudig verjaardagsfeest naar een hoger niveau met een elegante ballonslinger in zachte pasteltinten en een op maat gemaakte desserttafel." },
+  { src: suhaHero2, category: "Feesten", alt: "Evenementdecoratie", title: "Elegante Evenementstyling", description: "We ontwierpen een samenhangend decorconcept met cascaderende ballonarrangementen, verse bloemen en warme metallic accenten." },
+  { src: suhaIg2, category: "Bruiloften", alt: "Bruiloftdecoratie", title: "Romantische Bruiloftsdecoratie", description: "We creëerden een betoverende bruiloftssfeer met organische balloninstallaties, gedrapeerde stoffen en een romantisch kleurenpalet." },
+  { src: suhaIg4, category: "Feesten", alt: "Feestopstelling", title: "Gouden Jubileumviering", description: "We stelden een verfijnd jubileum samen met gouden accenten, weelderig groen en een opvallende ballondisplay." },
+  { src: suhaHero3, category: "Verjaardagen", alt: "Verjaardagsopstelling", title: "Magisch Verjaardagswonderland", description: "We brachten een verjaardagsvisie tot leven met een spectaculaire balloncascade, gecoördineerd servies en speelse details." },
+  { src: suhaIg5, category: "Feesten", alt: "Evenementstyling", title: "Chic Tuinfeest", description: "We transformeerden een buitenruimte tot een chic tuinfeest met zwevende ballonclusters en sfeerverlichting." },
+  { src: suhaIg6, category: "Bruiloften", alt: "Bruiloftopstelling", title: "Luxe Bruiloftsreceptie", description: "We ontwierpen een adembenemende receptieruimte met torenhoge ballonkolommen en op maat gemaakte centerpieces." },
+  { src: suhaHero4, category: "Verjaardagen", alt: "Feestdecoratie", title: "Mijlpaal Verjaardagsfeest", description: "We organiseerden een mijlpaalverjaardag met dramatische balloninstallaties en een gepersonaliseerde fotoachtergrond." },
+  { src: suhaIg7, category: "Feesten", alt: "Feestdecoratie", title: "Babyshower Gelukzaligheid", description: "We creëerden een dromerige babyshower setting met delicate ballonbogen in zachte tinten en een charmante dessertdisplay." },
+  { src: suhaIg8, category: "Feesten", alt: "Evenementdecoratie", title: "Pastel Droom Evenement", description: "We ontwierpen een etherische evenementenruimte met een vloeiende pastel ballonslinger en gecoördineerde bloemstukken." },
+  { src: suhaIg9, category: "Verjaardagen", alt: "Verjaardagsviering", title: "Glamoureuze Sweet Sixteen", description: "We tilden een sweet sixteen viering naar een hoger niveau met een dramatische ballonachtergrond en glamoureuze accenten." },
+  { src: suhaHero5, category: "Bruiloften", alt: "Bruiloftsceremonie", title: "Betoverende Ceremonieboog", description: "We maakten een adembenemend ceremoniedecor met een organische ballonboog verweven met verse bloemen." },
+  { src: suhaIg10, category: "Feesten", alt: "Evenementopstelling", title: "Tropische Viering", description: "We brachten tropische sferen tot leven met levendige ballonarrangementen, weelderig groen en exotische accenten." },
+  { src: suhaIg11, category: "Verjaardagen", alt: "Feestopstelling", title: "Elegante Eerste Verjaardag", description: "We ontwierpen een harterwarmende eerste verjaardag met een op maat gemaakte ballondisplay en schattige details." },
+  { src: suhaIg12, category: "Feesten", alt: "Viering styling", title: "Perfecte Verlovingsfeest", description: "We zetten het podium voor liefde met een romantische balloninstallatie en warm kaarslicht als perfect decor." },
+  { src: suhaIg3, category: "Bruiloften", alt: "Bruiloftstyling", title: "Klassieke Bruiloftselegantie", description: "We verfraaide een klassieke bruiloftslocatie met verfijnd ballondecor, elegante draperie en een tijdloos kleurenschema." },
 ];
 
-const categories = ["All", "Weddings", "Birthdays", "Celebrations"];
+const categories = ["Alles", "Bruiloften", "Verjaardagen", "Feesten"];
 
 const Portfolio = () => {
-  const [filter, setFilter] = useState("All");
+  const [filter, setFilter] = useState("Alles");
   const [lightbox, setLightbox] = useState<string | null>(null);
 
-  const filtered = filter === "All" ? allImages : allImages.filter((img) => img.category === filter);
+  const filtered = filter === "Alles" ? allImages : allImages.filter((img) => img.category === filter);
 
   return (
     <main>
       {/* Header */}
       <section className="pt-32 pb-12 section-padding text-center">
         <ScrollFadeIn>
-          <p className="font-body text-sm tracking-wider uppercase text-muted-foreground mb-4">Our Work</p>
-          <h1 className="heading-xl text-foreground mb-6">Portfolio</h1>
+          <p className="font-body text-sm tracking-wider uppercase text-muted-foreground mb-4">Ons Werk</p>
+          <h1 className="heading-xl text-foreground mb-6">Gallerij</h1>
           <p className="body-lg text-muted-foreground max-w-2xl mx-auto">
-            A glimpse into the moments we've helped create — each one unique, each one unforgettable.
+            Een kijkje in de momenten die wij hebben helpen creëren — elk uniek, elk onvergetelijk.
           </p>
         </ScrollFadeIn>
       </section>
@@ -114,13 +114,13 @@ const Portfolio = () => {
           <button
             className="absolute top-6 right-6 text-primary-foreground hover:opacity-70 transition-opacity"
             onClick={() => setLightbox(null)}
-            aria-label="Close lightbox"
+            aria-label="Sluiten"
           >
             <X size={32} />
           </button>
           <img
             src={lightbox}
-            alt="Portfolio full view"
+            alt="Portfolio volledig beeld"
             className="max-w-full max-h-[90vh] object-contain"
             onClick={(e) => e.stopPropagation()}
           />
@@ -130,15 +130,15 @@ const Portfolio = () => {
       {/* CTA */}
       <section className="section-padding bg-primary text-primary-foreground text-center">
         <ScrollFadeIn>
-          <h2 className="heading-lg mb-6">Love What You See?</h2>
+          <h2 className="heading-lg mb-6">Mooi Hè?</h2>
           <p className="body-lg opacity-80 mb-10 max-w-xl mx-auto">
-            Let us create something equally magical for you.
+            Laat ons iets even magisch voor jou creëren.
           </p>
           <Link
             to="/contact"
             className="inline-block bg-background text-foreground font-body text-sm tracking-wider uppercase px-10 py-4 hover:opacity-90 transition-opacity duration-300"
           >
-            Start Planning
+            Begin Met Plannen
           </Link>
         </ScrollFadeIn>
       </section>

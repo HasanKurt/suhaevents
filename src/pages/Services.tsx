@@ -8,28 +8,28 @@ import suhaIg8 from "@/assets/suha-ig-8.jpg";
 
 const services = [
   {
-    title: "Weddings",
-    description: "Your love story deserves a celebration as unique as you are. From intimate elopements to grand receptions, we handle every detail with grace — venue selection, floral design, catering coordination, and seamless day-of management.",
+    title: "Bruiloften",
+    description: "Jullie liefdesverhaal verdient een viering die net zo uniek is als jullie. Van intieme ceremonies tot grootse recepties, wij verzorgen elk detail met zorg — locatiekeuze, bloemdecoratie, catering coördinatie en naadloos dagmanagement.",
     image: suhaHero2,
   },
   {
-    title: "Corporate Events",
-    description: "Elevate your brand with impeccably planned corporate events. We specialize in galas, product launches, conferences, and team celebrations that reflect your company's values and leave a lasting impression.",
+    title: "Zakelijke Evenementen",
+    description: "Versterk je merk met onberispelijk geplande zakelijke evenementen. Wij specialiseren ons in gala's, productlanceringen, conferenties en teamvieringen die de waarden van je bedrijf weerspiegelen.",
     image: suhaHero3,
   },
   {
-    title: "Private Celebrations",
-    description: "Birthdays, anniversaries, baby showers, and milestone moments — we make every personal celebration feel truly special with thoughtful design and flawless coordination.",
+    title: "Privé Feesten",
+    description: "Verjaardagen, jubilea, babyshowers en mijlpalen — wij maken elke persoonlijke viering echt bijzonder met doordacht design en vlekkeloze coördinatie.",
     image: suhaHero4,
   },
   {
-    title: "Luxury Dinner Parties",
-    description: "Intimate gatherings elevated to art. From table styling to menu curation, we create dining experiences that engage all the senses in the most elegant settings.",
+    title: "Gender Reveals",
+    description: "Het grote moment verdient een prachtige onthulling. Wij creëren adembenemende gender reveal decoraties met ballonnen, confetti en verassingsmomenten die jullie nooit zullen vergeten.",
     image: suhaIg7,
   },
   {
-    title: "Destination Events",
-    description: "Dream beyond borders. We plan and execute breathtaking events in stunning locations, handling every logistical detail so you can focus on enjoying the moment.",
+    title: "Babyshowers",
+    description: "Vier de komst van jullie kleintje met een stijlvolle babyshower. Van dromerige ballonbogen tot elegante desserttafels — wij zorgen voor een onvergetelijke viering van nieuw leven.",
     image: suhaIg8,
   },
 ];
@@ -40,10 +40,10 @@ const Services = () => {
       {/* Header */}
       <section className="pt-32 pb-16 section-padding text-center">
         <ScrollFadeIn>
-          <p className="font-body text-sm tracking-wider uppercase text-muted-foreground mb-4">What We Offer</p>
-          <h1 className="heading-xl text-foreground mb-6">Our Services</h1>
+          <p className="font-body text-sm tracking-wider uppercase text-muted-foreground mb-4">Wat Wij Bieden</p>
+          <h1 className="heading-xl text-foreground mb-6">Onze Diensten</h1>
           <p className="body-lg text-muted-foreground max-w-2xl mx-auto">
-            Every event is a masterpiece waiting to unfold. Discover how we can bring your vision to life.
+            Elk evenement is een meesterwerk dat wacht om zich te ontvouwen. Ontdek hoe wij jouw visie tot leven kunnen brengen.
           </p>
         </ScrollFadeIn>
       </section>
@@ -74,7 +74,7 @@ const Services = () => {
                     to="/contact"
                     className="inline-block bg-primary text-primary-foreground font-body text-sm tracking-wider uppercase px-8 py-3 hover:opacity-90 transition-opacity duration-300"
                   >
-                    Request a Quote
+                    Vraag Offerte Aan
                   </Link>
                 </div>
               </div>
@@ -86,15 +86,15 @@ const Services = () => {
       {/* CTA */}
       <section className="section-padding bg-secondary text-center">
         <ScrollFadeIn>
-          <h2 className="heading-lg text-foreground mb-6">Don't See What You're Looking For?</h2>
+          <h2 className="heading-lg text-foreground mb-6">Niet Gevonden Wat Je Zoekt?</h2>
           <p className="body-lg text-muted-foreground mb-10 max-w-xl mx-auto">
-            We tailor every event to your unique needs. Reach out and let's discuss your dream celebration.
+            Wij stemmen elk evenement af op jouw unieke wensen. Neem contact op en laten we jouw droomviering bespreken.
           </p>
           <Link
             to="/contact"
             className="inline-block bg-primary text-primary-foreground font-body text-sm tracking-wider uppercase px-10 py-4 hover:opacity-90 transition-opacity duration-300"
           >
-            Get in Touch
+            Neem Contact Op
           </Link>
         </ScrollFadeIn>
       </section>
