@@ -143,7 +143,7 @@ const Contact = () => {
               </div>
 
               <div className="flex gap-4">
-                <a href="https://instagram.com/suhaevents.nl" target="_blank" rel="noopener noreferrer" className="text-primary hover:opacity-70 transition-opacity" aria-label="Instagram">
+                <a href="https://instagram.com/suha_events" target="_blank" rel="noopener noreferrer" className="text-primary hover:opacity-70 transition-opacity" aria-label="Instagram">
                   <Instagram size={22} />
                 </a>
                 <a href="#" className="text-primary hover:opacity-70 transition-opacity" aria-label="Facebook">
