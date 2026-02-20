@@ -52,7 +52,7 @@ const Footer = () => {
               </li>
             </ul>
             <div className="flex gap-4 mt-6">
-              <a href="https://instagram.com/suhaevents.nl" target="_blank" rel="noopener noreferrer" className="opacity-80 hover:opacity-100 transition-opacity" aria-label="Instagram">
+              <a href="https://instagram.com/suha_events" target="_blank" rel="noopener noreferrer" className="opacity-80 hover:opacity-100 transition-opacity" aria-label="Instagram">
                 <Instagram size={20} />
               </a>
               <a href="#" className="opacity-80 hover:opacity-100 transition-opacity" aria-label="Facebook">
