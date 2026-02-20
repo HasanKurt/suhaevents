@@ -13,15 +13,15 @@ import weddingImage from "@/assets/wedding-service.jpg";
 import corporateImage from "@/assets/corporate-service.jpg";
 
 const allImages = [
-  { src: portfolio1, category: "Events", alt: "Outdoor evening event" },
-  { src: heroImage, category: "Weddings", alt: "Wedding table setting" },
-  { src: portfolio2, category: "Details", alt: "Gold cutlery detail" },
-  { src: portfolio3, category: "Details", alt: "Floral centerpiece" },
-  { src: weddingImage, category: "Weddings", alt: "Wedding ceremony" },
-  { src: portfolio4, category: "Events", alt: "Grand venue entrance" },
-  { src: portfolio5, category: "Details", alt: "Champagne toast" },
-  { src: corporateImage, category: "Corporate", alt: "Corporate gala" },
-  { src: portfolio6, category: "Events", alt: "Outdoor lounge" },
+  { src: portfolio1, category: "Events", alt: "Outdoor evening event", title: "Garden Soirée — Anniversary Celebration", description: "We transformed a plain garden into an enchanting evening venue with draped linens, warm string lights, and an intimate champagne bar that set the perfect tone for a 25th anniversary." },
+  { src: heroImage, category: "Weddings", alt: "Wedding table setting", title: "Golden Hour — Luxury Wedding Reception", description: "We elevated the dining experience with gold candelabras, lush white floral arrangements, and a warm candlelit ambiance that turned a standard banquet hall into a romantic haven." },
+  { src: portfolio2, category: "Details", alt: "Gold cutlery detail", title: "The Art of Detail — Bespoke Table Styling", description: "We replaced generic tableware with curated gold cutlery, hand-lettered place cards, and crystal stemware, creating an intimate and refined dining experience for each guest." },
+  { src: portfolio3, category: "Details", alt: "Floral centerpiece", title: "Bloom & Glow — Floral Design", description: "We designed a stunning white rose centerpiece in a glass bowl surrounded by soft candlelight, turning a simple table into a breathtaking focal point of elegance." },
+  { src: weddingImage, category: "Weddings", alt: "Wedding ceremony", title: "Sunset Vows — Outdoor Ceremony", description: "We designed a dreamy outdoor ceremony with a flowing white draped arch, rose petal aisle, and golden hour timing that made the venue feel like a fairy tale setting." },
+  { src: portfolio4, category: "Events", alt: "Grand venue entrance", title: "Grand Entrance — Venue Transformation", description: "We reimagined a classic ballroom entrance with a cascading floral arch, draped champagne fabric, and crystal chandelier accents that left guests in awe from the first step." },
+  { src: portfolio5, category: "Details", alt: "Champagne toast", title: "Cheers to Perfection — Celebration Moments", description: "We curated a signature champagne moment with crystal flutes and golden bokeh lighting, creating an unforgettable toast setting that felt effortlessly luxurious." },
+  { src: corporateImage, category: "Corporate", alt: "Corporate gala", title: "Black Tie Elegance — Annual Corporate Gala", description: "We transformed a convention space into a sophisticated gala with round table seating, crystal chandeliers, and warm ambient lighting that impressed 300+ executives." },
+  { src: portfolio6, category: "Events", alt: "Outdoor lounge", title: "Twilight Lounge — Private Garden Party", description: "We created an outdoor living room experience with plush white seating, cascading candles, and draped canopies that turned a backyard into a five-star retreat." },
 ];
 
 const categories = ["All", "Weddings", "Events", "Corporate", "Details"];
@@ -68,7 +68,7 @@ const Portfolio = () => {
           {filtered.map((img, i) => (
             <ScrollFadeIn key={`${img.src}-${i}`} delay={i * 80}>
               <div
-                className="mb-4 overflow-hidden cursor-pointer group break-inside-avoid"
+                className="mb-4 overflow-hidden cursor-pointer group break-inside-avoid relative"
                 onClick={() => setLightbox(img.src)}
               >
                 <img
@@ -77,6 +77,12 @@ const Portfolio = () => {
                   className="w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   loading="lazy"
                 />
+                <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/60 transition-all duration-500 flex items-end">
+                  <div className="p-5 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+                    <h3 className="font-heading text-lg text-primary-foreground mb-1">{img.title}</h3>
+                    <p className="font-body text-sm text-primary-foreground/80 leading-relaxed">{img.description}</p>
+                  </div>
+                </div>
               </div>
             </ScrollFadeIn>
           ))}
