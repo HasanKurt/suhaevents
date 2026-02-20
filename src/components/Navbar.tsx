@@ -8,6 +8,7 @@ const navLinks = [
   { to: "/services", label: "Diensten" },
   { to: "/portfolio", label: "Gallerij" },
   { to: "/contact", label: "Contact" },
+  { to: "/voorwaarden", label: "Voorwaarden" },
 ];
 
 const homeSections = [
