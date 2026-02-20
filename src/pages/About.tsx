@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import ScrollFadeIn from "@/components/ScrollFadeIn";
-import aboutHeader from "@/assets/about-header.jpg";
-import founderImage from "@/assets/about-founder.jpg";
+import aboutHeader from "@/assets/suha-hero-5.jpg";
+import founderImage from "@/assets/suha-founder.jpg";
 
 const About = () => {
   return (

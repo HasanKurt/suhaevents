@@ -2,29 +2,45 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import ScrollFadeIn from "@/components/ScrollFadeIn";
 import { X } from "lucide-react";
-import portfolio1 from "@/assets/portfolio-1.jpg";
-import portfolio2 from "@/assets/portfolio-2.jpg";
-import portfolio3 from "@/assets/portfolio-3.jpg";
-import portfolio4 from "@/assets/portfolio-4.jpg";
-import portfolio5 from "@/assets/portfolio-5.jpg";
-import portfolio6 from "@/assets/portfolio-6.jpg";
-import heroImage from "@/assets/hero-event.jpg";
-import weddingImage from "@/assets/wedding-service.jpg";
-import corporateImage from "@/assets/corporate-service.jpg";
+import suhaHero1 from "@/assets/suha-hero-1.jpg";
+import suhaHero2 from "@/assets/suha-hero-2.jpg";
+import suhaHero3 from "@/assets/suha-hero-3.jpg";
+import suhaHero4 from "@/assets/suha-hero-4.jpg";
+import suhaHero5 from "@/assets/suha-hero-5.jpg";
+import suhaIg1 from "@/assets/suha-ig-1.jpg";
+import suhaIg2 from "@/assets/suha-ig-2.jpg";
+import suhaIg3 from "@/assets/suha-ig-3.jpg";
+import suhaIg4 from "@/assets/suha-ig-4.jpg";
+import suhaIg5 from "@/assets/suha-ig-5.jpg";
+import suhaIg6 from "@/assets/suha-ig-6.jpg";
+import suhaIg7 from "@/assets/suha-ig-7.jpg";
+import suhaIg8 from "@/assets/suha-ig-8.jpg";
+import suhaIg9 from "@/assets/suha-ig-9.jpg";
+import suhaIg10 from "@/assets/suha-ig-10.jpg";
+import suhaIg11 from "@/assets/suha-ig-11.jpg";
+import suhaIg12 from "@/assets/suha-ig-12.jpg";
 
 const allImages = [
-  { src: portfolio1, category: "Events", alt: "Outdoor evening event", title: "Garden Soirée — Anniversary Celebration", description: "We transformed a plain garden into an enchanting evening venue with draped linens, warm string lights, and an intimate champagne bar that set the perfect tone for a 25th anniversary." },
-  { src: heroImage, category: "Weddings", alt: "Wedding table setting", title: "Golden Hour — Luxury Wedding Reception", description: "We elevated the dining experience with gold candelabras, lush white floral arrangements, and a warm candlelit ambiance that turned a standard banquet hall into a romantic haven." },
-  { src: portfolio2, category: "Details", alt: "Gold cutlery detail", title: "The Art of Detail — Bespoke Table Styling", description: "We replaced generic tableware with curated gold cutlery, hand-lettered place cards, and crystal stemware, creating an intimate and refined dining experience for each guest." },
-  { src: portfolio3, category: "Details", alt: "Floral centerpiece", title: "Bloom & Glow — Floral Design", description: "We designed a stunning white rose centerpiece in a glass bowl surrounded by soft candlelight, turning a simple table into a breathtaking focal point of elegance." },
-  { src: weddingImage, category: "Weddings", alt: "Wedding ceremony", title: "Sunset Vows — Outdoor Ceremony", description: "We designed a dreamy outdoor ceremony with a flowing white draped arch, rose petal aisle, and golden hour timing that made the venue feel like a fairy tale setting." },
-  { src: portfolio4, category: "Events", alt: "Grand venue entrance", title: "Grand Entrance — Venue Transformation", description: "We reimagined a classic ballroom entrance with a cascading floral arch, draped champagne fabric, and crystal chandelier accents that left guests in awe from the first step." },
-  { src: portfolio5, category: "Details", alt: "Champagne toast", title: "Cheers to Perfection — Celebration Moments", description: "We curated a signature champagne moment with crystal flutes and golden bokeh lighting, creating an unforgettable toast setting that felt effortlessly luxurious." },
-  { src: corporateImage, category: "Corporate", alt: "Corporate gala", title: "Black Tie Elegance — Annual Corporate Gala", description: "We transformed a convention space into a sophisticated gala with round table seating, crystal chandeliers, and warm ambient lighting that impressed 300+ executives." },
-  { src: portfolio6, category: "Events", alt: "Outdoor lounge", title: "Twilight Lounge — Private Garden Party", description: "We created an outdoor living room experience with plush white seating, cascading candles, and draped canopies that turned a backyard into a five-star retreat." },
+  { src: suhaHero1, category: "Celebrations", alt: "Balloon decoration setup", title: "Blush & Gold Balloon Arch", description: "We transformed a plain venue entrance with a stunning blush pink and gold balloon arch, adding hanging pendant lights and a custom cake backdrop that created a warm, inviting focal point." },
+  { src: suhaIg1, category: "Birthdays", alt: "Birthday decoration", title: "Dreamy Birthday Setup", description: "We elevated a simple birthday party with an elegant balloon garland in soft pastels, a custom dessert table arrangement, and coordinated décor elements that made the celebration picture-perfect." },
+  { src: suhaHero2, category: "Celebrations", alt: "Event decoration", title: "Elegant Event Styling", description: "We designed a cohesive décor concept using cascading balloon arrangements, fresh florals, and warm metallic accents that turned a standard space into a stunning celebration venue." },
+  { src: suhaIg2, category: "Weddings", alt: "Wedding decoration", title: "Romantic Wedding Décor", description: "We created an enchanting wedding atmosphere with organic balloon installations, draped fabrics, and a romantic color palette that perfectly complemented the couple's love story." },
+  { src: suhaIg4, category: "Celebrations", alt: "Celebration setup", title: "Golden Anniversary Celebration", description: "We curated a sophisticated anniversary setup with gold accents, lush greenery, and an eye-catching balloon display that honored years of love with timeless elegance." },
+  { src: suhaHero3, category: "Birthdays", alt: "Birthday setup", title: "Whimsical Birthday Wonderland", description: "We brought a birthday vision to life with a show-stopping balloon cascade, coordinated tableware, and playful details that delighted guests of all ages." },
+  { src: suhaIg5, category: "Celebrations", alt: "Event styling", title: "Chic Garden Party", description: "We transformed an outdoor area into a chic garden party with floating balloon clusters, rustic-meets-glam table settings, and ambient lighting for an unforgettable evening." },
+  { src: suhaIg6, category: "Weddings", alt: "Wedding setup", title: "Luxe Wedding Reception", description: "We designed a breathtaking reception space with towering balloon columns, custom centerpieces, and a harmonious color scheme that created an atmosphere of pure romance." },
+  { src: suhaHero4, category: "Birthdays", alt: "Party decoration", title: "Milestone Birthday Bash", description: "We orchestrated a milestone birthday with dramatic balloon installations, a personalized photo backdrop, and coordinated styling that made the guest of honor feel truly special." },
+  { src: suhaIg7, category: "Celebrations", alt: "Celebration décor", title: "Baby Shower Bliss", description: "We created a dreamy baby shower setting with delicate balloon arches in soft hues, a charming dessert display, and thoughtful details that celebrated new beginnings beautifully." },
+  { src: suhaIg8, category: "Celebrations", alt: "Event decoration", title: "Pastel Dream Event", description: "We designed an ethereal event space with a flowing pastel balloon garland, coordinated floral arrangements, and subtle gold touches that created a warm, magical ambiance." },
+  { src: suhaIg9, category: "Birthdays", alt: "Birthday celebration", title: "Glamorous Sweet Sixteen", description: "We elevated a sweet sixteen celebration with a dramatic balloon backdrop, custom lighting design, and glamorous accents that made the birthday girl's dreams come true." },
+  { src: suhaHero5, category: "Weddings", alt: "Wedding ceremony", title: "Enchanted Ceremony Arch", description: "We crafted a breathtaking ceremony backdrop with an organic balloon arch intertwined with fresh blooms, creating a magical setting for exchanging vows." },
+  { src: suhaIg10, category: "Celebrations", alt: "Event setup", title: "Tropical Celebration", description: "We brought tropical vibes to life with vibrant balloon arrangements, lush greenery, and exotic accents that transported guests to a paradise celebration." },
+  { src: suhaIg11, category: "Birthdays", alt: "Party setup", title: "Elegant First Birthday", description: "We designed a heartwarming first birthday with a custom balloon display, coordinated color palette, and adorable details that made baby's big day truly memorable." },
+  { src: suhaIg12, category: "Celebrations", alt: "Celebration styling", title: "Engagement Party Perfection", description: "We set the stage for love with a romantic balloon installation, scattered rose petals, and warm candlelight that created the perfect backdrop for a memorable engagement celebration." },
+  { src: suhaIg3, category: "Weddings", alt: "Wedding styling", title: "Classic Wedding Elegance", description: "We enhanced a classic wedding venue with refined balloon décor, elegant drapery, and a timeless color scheme that added sophistication without overwhelming the natural beauty of the space." },
 ];
 
-const categories = ["All", "Weddings", "Events", "Corporate", "Details"];
+const categories = ["All", "Weddings", "Birthdays", "Celebrations"];
 
 const Portfolio = () => {
   const [filter, setFilter] = useState("All");
@@ -66,7 +82,7 @@ const Portfolio = () => {
       <section className="px-6 md:px-12 lg:px-24 pb-20">
         <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 max-w-7xl mx-auto">
           {filtered.map((img, i) => (
-            <ScrollFadeIn key={`${img.src}-${i}`} delay={i * 80}>
+            <ScrollFadeIn key={`${img.alt}-${i}`} delay={i * 80}>
               <div
                 className="mb-4 overflow-hidden cursor-pointer group break-inside-avoid relative"
                 onClick={() => setLightbox(img.src)}
