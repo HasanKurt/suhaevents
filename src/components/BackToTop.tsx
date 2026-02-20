@@ -15,7 +15,7 @@ const BackToTop = () => {
   return (
     <button
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-      className="fixed bottom-8 right-8 z-40 w-12 h-12 flex items-center justify-center bg-primary text-primary-foreground shadow-lg hover:opacity-80 transition-opacity duration-300 fade-in-up"
+      className="fixed bottom-24 right-8 z-40 w-12 h-12 flex items-center justify-center bg-primary text-primary-foreground shadow-lg hover:opacity-80 transition-opacity duration-300 fade-in-up"
       aria-label="Back to top"
     >
       <ChevronUp size={20} />
