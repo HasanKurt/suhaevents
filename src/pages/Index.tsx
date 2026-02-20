@@ -1,20 +1,20 @@
 import { Link } from "react-router-dom";
 import ScrollFadeIn from "@/components/ScrollFadeIn";
-import heroImage from "@/assets/hero-event.jpg";
-import founderImage from "@/assets/about-founder.jpg";
-import weddingImage from "@/assets/wedding-service.jpg";
-import corporateImage from "@/assets/corporate-service.jpg";
-import privateImage from "@/assets/private-service.jpg";
-import portfolio1 from "@/assets/portfolio-1.jpg";
-import portfolio2 from "@/assets/portfolio-2.jpg";
-import portfolio3 from "@/assets/portfolio-3.jpg";
-import portfolio4 from "@/assets/portfolio-4.jpg";
+import heroImage from "@/assets/suha-hero-1.jpg";
+import founderImage from "@/assets/suha-founder.jpg";
+import suhaHero2 from "@/assets/suha-hero-2.jpg";
+import suhaHero3 from "@/assets/suha-hero-3.jpg";
+import suhaHero4 from "@/assets/suha-hero-4.jpg";
+import suhaIg1 from "@/assets/suha-ig-1.jpg";
+import suhaIg4 from "@/assets/suha-ig-4.jpg";
+import suhaIg5 from "@/assets/suha-ig-5.jpg";
+import suhaIg6 from "@/assets/suha-ig-6.jpg";
 import { Star } from "lucide-react";
 
 const services = [
-  { title: "Weddings", description: "From intimate ceremonies to grand celebrations, we create your perfect day.", image: weddingImage },
-  { title: "Corporate Events", description: "Impactful corporate gatherings that leave lasting impressions.", image: corporateImage },
-  { title: "Private Celebrations", description: "Birthdays, anniversaries, and milestones crafted with love.", image: privateImage },
+  { title: "Weddings", description: "From intimate ceremonies to grand celebrations, we create your perfect day.", image: suhaHero2 },
+  { title: "Corporate Events", description: "Impactful corporate gatherings that leave lasting impressions.", image: suhaHero3 },
+  { title: "Private Celebrations", description: "Birthdays, anniversaries, and milestones crafted with love.", image: suhaHero4 },
 ];
 
 const testimonials = [
@@ -23,7 +23,7 @@ const testimonials = [
   { name: "Anna de Vries", text: "They turned my vision into reality with such elegance and grace. Truly a dream team.", event: "Birthday Celebration" },
 ];
 
-const portfolioImages = [portfolio1, portfolio2, portfolio3, portfolio4];
+const portfolioImages = [suhaIg1, suhaIg4, suhaIg5, suhaIg6];
 
 const Index = () => {
   return (

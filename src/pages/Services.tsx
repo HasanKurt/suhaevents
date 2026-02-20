@@ -1,36 +1,36 @@
 import { Link } from "react-router-dom";
 import ScrollFadeIn from "@/components/ScrollFadeIn";
-import weddingImage from "@/assets/wedding-service.jpg";
-import corporateImage from "@/assets/corporate-service.jpg";
-import privateImage from "@/assets/private-service.jpg";
-import portfolio4 from "@/assets/portfolio-4.jpg";
-import portfolio6 from "@/assets/portfolio-6.jpg";
+import suhaHero2 from "@/assets/suha-hero-2.jpg";
+import suhaHero3 from "@/assets/suha-hero-3.jpg";
+import suhaHero4 from "@/assets/suha-hero-4.jpg";
+import suhaIg7 from "@/assets/suha-ig-7.jpg";
+import suhaIg8 from "@/assets/suha-ig-8.jpg";
 
 const services = [
   {
     title: "Weddings",
     description: "Your love story deserves a celebration as unique as you are. From intimate elopements to grand receptions, we handle every detail with grace — venue selection, floral design, catering coordination, and seamless day-of management.",
-    image: weddingImage,
+    image: suhaHero2,
   },
   {
     title: "Corporate Events",
     description: "Elevate your brand with impeccably planned corporate events. We specialize in galas, product launches, conferences, and team celebrations that reflect your company's values and leave a lasting impression.",
-    image: corporateImage,
+    image: suhaHero3,
   },
   {
     title: "Private Celebrations",
     description: "Birthdays, anniversaries, baby showers, and milestone moments — we make every personal celebration feel truly special with thoughtful design and flawless coordination.",
-    image: privateImage,
+    image: suhaHero4,
   },
   {
     title: "Luxury Dinner Parties",
     description: "Intimate gatherings elevated to art. From table styling to menu curation, we create dining experiences that engage all the senses in the most elegant settings.",
-    image: portfolio4,
+    image: suhaIg7,
   },
   {
     title: "Destination Events",
     description: "Dream beyond borders. We plan and execute breathtaking events in stunning locations, handling every logistical detail so you can focus on enjoying the moment.",
-    image: portfolio6,
+    image: suhaIg8,
   },
 ];
 
