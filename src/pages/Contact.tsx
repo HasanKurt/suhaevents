@@ -14,6 +14,15 @@ const Contact = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    const message = [
+      `Naam: ${formData.name}`,
+      `E-mail: ${formData.email}`,
+      formData.phone ? `Telefoon: ${formData.phone}` : '',
+      formData.eventType ? `Type evenement: ${formData.eventType}` : '',
+      `Bericht: ${formData.message}`,
+    ].filter(Boolean).join('\n');
+    const whatsappUrl = `https://wa.me/31653319720?text=${encodeURIComponent(message)}`;
+    window.open(whatsappUrl, '_blank');
     setSubmitted(true);
   };
 
