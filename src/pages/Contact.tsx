@@ -23,10 +23,8 @@ const Contact = () => {
     const payload = {
       name: formData.name,
       email: formData.email,
-      message: [
-        formData.phone ? `Telefoon: ${formData.phone}` : '',
-        formData.message,
-      ].filter(Boolean).join('\n\n'),
+      phone: formData.phone,
+      message: formData.message,
       category: formData.eventType || 'anders',
     };
 
