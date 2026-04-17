@@ -12,18 +12,40 @@ const Contact = () => {
   });
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    const message = [
-      `Naam: ${formData.name}`,
-      `E-mail: ${formData.email}`,
-      formData.phone ? `Telefoon: ${formData.phone}` : '',
-      formData.eventType ? `Type evenement: ${formData.eventType}` : '',
-      `Bericht: ${formData.message}`,
-    ].filter(Boolean).join('\n');
-    const whatsappUrl = `https://wa.me/31653319720?text=${encodeURIComponent(message)}`;
-    window.open(whatsappUrl, '_blank');
-    setSubmitted(true);
+    setSubmitting(true);
+    setError(null);
+
+    const payload = {
+      name: formData.name,
+      email: formData.email,
+      message: [
+        formData.phone ? `Telefoon: ${formData.phone}` : '',
+        formData.message,
+      ].filter(Boolean).join('\n\n'),
+      category: formData.eventType || 'anders',
+    };
+
+    try {
+      const res = await fetch(
+        'https://suhaevents-backend-aqavhbcedug9d8cq.germanywestcentral-01.azurewebsites.net/',
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        }
+      );
+      if (!res.ok) throw new Error(`Status ${res.status}`);
+      setSubmitted(true);
+    } catch (err) {
+      setError('Er ging iets mis bij het verzenden. Probeer het opnieuw of neem direct contact op via WhatsApp.');
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -122,12 +144,16 @@ const Contact = () => {
                     className="w-full bg-transparent border-b border-border py-3 font-body text-foreground focus:outline-none focus:border-primary transition-colors resize-none"
                   />
                 </div>
+                {error && (
+                  <p className="body-base text-destructive">{error}</p>
+                )}
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2 bg-primary text-primary-foreground font-body text-sm tracking-wider uppercase px-10 py-4 hover:opacity-90 transition-opacity duration-300"
+                  disabled={submitting}
+                  className="inline-flex items-center gap-2 bg-primary text-primary-foreground font-body text-sm tracking-wider uppercase px-10 py-4 hover:opacity-90 transition-opacity duration-300 disabled:opacity-50"
                 >
                   <Send size={16} />
-                  Verstuur Bericht
+                  {submitting ? 'Versturen...' : 'Verstuur Bericht'}
                 </button>
               </form>
             )}
