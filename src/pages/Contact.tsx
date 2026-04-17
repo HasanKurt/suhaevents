@@ -144,12 +144,16 @@ const Contact = () => {
                     className="w-full bg-transparent border-b border-border py-3 font-body text-foreground focus:outline-none focus:border-primary transition-colors resize-none"
                   />
                 </div>
+                {error && (
+                  <p className="body-base text-destructive">{error}</p>
+                )}
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2 bg-primary text-primary-foreground font-body text-sm tracking-wider uppercase px-10 py-4 hover:opacity-90 transition-opacity duration-300"
+                  disabled={submitting}
+                  className="inline-flex items-center gap-2 bg-primary text-primary-foreground font-body text-sm tracking-wider uppercase px-10 py-4 hover:opacity-90 transition-opacity duration-300 disabled:opacity-50"
                 >
                   <Send size={16} />
-                  Verstuur Bericht
+                  {submitting ? 'Versturen...' : 'Verstuur Bericht'}
                 </button>
               </form>
             )}
