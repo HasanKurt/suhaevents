@@ -30,7 +30,7 @@ const Contact = () => {
 
     try {
       const res = await fetch(
-        'https://suhaevents-backend-aqavhbcedug9d8cq.germanywestcentral-01.azurewebsites.net/',
+        'https://suhaeventsbackendnew-a3chf5feggfxcjaw.germanywestcentral-01.azurewebsites.net/',
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
